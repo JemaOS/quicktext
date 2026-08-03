@@ -1,0 +1,14 @@
+*.geany
+*.sublime-project
+*.sublime-workspace
+build
+test/unit/*/*.js
+
+third_party/codemirror.next/chunk/*
+third_party/codemirror.next/node_modules/*
+third_party/codemirror.next/bundle.js
+third_party/codemirror.next/bundle.d.ts
+third_party/codemirror.next/codemirror.next.*
+!third_party/codemirror.next/codemirror.next.bin.js
+.vercel
+.env*.local
